@@ -1,0 +1,46 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+
+ERROR - 2025-11-11 17:27:36 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:27:44 --> Could not find the language line "purchase_widget"
+ERROR - 2025-11-11 17:27:48 --> Severity: 8192 --> Creation of dynamic property PurchaseLic::$check_interval_file is deprecated E:\Windows\xampp\htdocs\perfex-crm\perfex_crm\modules\purchase\libraries\gtsslib.php 59
+ERROR - 2025-11-11 17:27:48 --> Severity: 8192 --> Creation of dynamic property PurchaseLic::$check_interval_file is deprecated E:\Windows\xampp\htdocs\perfex-crm\perfex_crm\modules\purchase\libraries\gtsslib.php 59
+ERROR - 2025-11-11 17:27:50 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:27:50 --> Severity: Warning --> Undefined variable $setup_menu E:\Windows\xampp\htdocs\perfex-crm\perfex_crm\application\views\admin\includes\setup_menu.php 20
+ERROR - 2025-11-11 17:27:50 --> Severity: Warning --> foreach() argument must be of type array|object, null given E:\Windows\xampp\htdocs\perfex-crm\perfex_crm\application\views\admin\includes\setup_menu.php 20
+ERROR - 2025-11-11 17:27:50 --> Severity: Warning --> Undefined variable $sidebar_menu E:\Windows\xampp\htdocs\perfex-crm\perfex_crm\application\views\admin\includes\aside.php 67
+ERROR - 2025-11-11 17:27:50 --> Severity: Warning --> foreach() argument must be of type array|object, null given E:\Windows\xampp\htdocs\perfex-crm\perfex_crm\application\views\admin\includes\aside.php 67
+ERROR - 2025-11-11 17:28:38 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:29:08 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:54:55 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:55:12 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:55:12 --> Could not find the language line "features"
+ERROR - 2025-11-11 17:56:36 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:56:50 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 17:56:50 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:03:17 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:03:31 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:03:31 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:05:56 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:05:56 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:06:10 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:06:10 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:06:31 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:06:31 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:06:37 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:06:38 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:06:56 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:06:56 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:07:02 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:07:04 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:07:15 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:07:15 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:07:32 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:07:33 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:08:16 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:09:09 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:09:09 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:16:51 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:16:51 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:18:01 --> Could not find the language line "Purchase Quotation Added EST-000001"
+ERROR - 2025-11-11 18:18:01 --> Could not find the language line "features"
+ERROR - 2025-11-11 18:18:33 --> Could not find the language line "Purchase Quotation Added EST-000001"
